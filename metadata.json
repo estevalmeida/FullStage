@@ -1,0 +1,6 @@
+{
+  "name": "FullStage",
+  "description": "Exibição em tela cheia estilo PC para músicas tocando agora no Spotify e players de mídia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
